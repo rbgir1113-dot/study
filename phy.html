@@ -1,25 +1,55 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <style>
-    #ngh {
-      font-size: 15px;
-      color: green;
-    }
-    #lgh {
-      font-size: 20px;
-      color: burlywood;
-    }
-  </style>
-  <title>박하영</title>
-</head>
-<body>
-  <h1 id="ngh">이름 : 노규호</h1>
-  <h1 id="ngh">취미 : 게임</h1>
-  <h1 id="ngh">좋아하는 음식 : 고기</h1>
-  <h2 id="lgh">이름 : 이규혁</h2>
-  <h2 id="lgh">취미 : 영화관람</h2>
-  <h2 id="lgh">좋아하는 음식 : 치킨</h2>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      /* 노규호 님 스타일 */
+      /* 아이디로 된거 클래스로 변경 */
+      .ngh {
+        font-size: 15px;
+        color: green;
+      }
+
+      /* 이규혁 님 스타일 */
+      /* 아이디로 된거 클래스로 변경 */
+      .lgh {
+        font-size: 20px;
+        color: burlywood;
+      }
+
+      /* 신철민 정의 스타일 */
+      .scm-name {
+        font-size: 30px;
+        font-weight: 600;
+      }
+      .scm-hobby {
+        font-size: 25px;
+        font-weight: 500;
+      }
+      .scm-food {
+        font-size: 23px;
+        font-weight: 500;
+        color: red;
+      }
+    </style>
+    <title>박하영</title>
+  </head>
+  <body>
+    <!-- 노규호 님 -->
+    <h1 class="ngh">이름 : 노규호</h1>
+    <h1 class="ngh">취미 : 게임</h1>
+    <h1 class="ngh">좋아하는 음식 : 고기</h1>
+
+    <!-- 이규혁 님 -->
+    <!-- 아이디는 고유 해야 함 // 클래스로 해야 함 -->
+    <h2 class="lgh">이름 : 이규혁</h2>
+    <h2 class="lgh">취미 : 영화관람</h2>
+    <h2 class="lgh">좋아하는 음식 : 치킨</h2>
+
+    <!-- 신철민 소개 -->
+    <div class="scm-name">이름: 신철민</div>
+    <div class="scm-hobby">취미: 음악감상</div>
+    <div class="scm-food">좋아하는 음식: 육회</div>
+  </body>
+</html>
